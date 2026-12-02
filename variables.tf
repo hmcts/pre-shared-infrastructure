@@ -52,7 +52,7 @@ variable "pgsql_version" {
 variable "pg_sku" {
   description = "The SKU of the PostgreSQL flexible server"
   type        = string
-  default     = "GP_Standard_D2s_v3"         # Version Here
+  default     = "GP_Standard_D2s_v3" # Version Here
 }
 
 variable "database_backup_retention_days" {
