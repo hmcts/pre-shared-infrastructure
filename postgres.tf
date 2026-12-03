@@ -59,10 +59,10 @@ module "data_store_db_v14" {
   pgsql_version         = var.pgsql_version
   backup_retention_days = var.database_backup_retention_days
   pgsql_sku             = var.pg_sku
-  location             = var.location
-  resource_group_name  = data.azurerm_resource_group.rg.name
-  pgsql_admin_username = var.pgsql_admin_username
-  pgsql_storage_mb     = var.pgsql_storage_mb
+  location              = var.location
+  resource_group_name   = data.azurerm_resource_group.rg.name
+  pgsql_admin_username  = var.pgsql_admin_username
+  pgsql_storage_mb      = var.pgsql_storage_mb
 
   pgsql_server_configuration = local.db_config
 
