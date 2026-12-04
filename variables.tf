@@ -49,6 +49,12 @@ variable "pgsql_version" {
   default = "14"
 }
 
+variable "pg_sku" {
+  description = "The SKU of the PostgreSQL flexible server"
+  type        = string
+  default     = "GP_Standard_D2s_v3"
+}
+
 variable "database_backup_retention_days" {
   default = 35
 }
