@@ -19,5 +19,3 @@ cnp_vault_sub = "1c4f0704-a29e-403d-b719-b90c34ef14c9"
 pgsql_version = "18"
 
 database_backup_retention_days = 7
-
-service_criticality = 4
