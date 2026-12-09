@@ -11,5 +11,6 @@ restore_policy_days = "1"
 
 # Database
 pgsql_version = "18"
+pg_sku        = "GP_Standard_D2ds_v5"
 
 cnp_vault_sub = "1c4f0704-a29e-403d-b719-b90c34ef14c9"
