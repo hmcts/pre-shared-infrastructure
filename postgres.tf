@@ -48,17 +48,17 @@ module "data_store_db_v14" {
   enable_read_only_group_access = true
 
   pgsql_databases = var.env != "dev" ? [
-      {
-        name : "pre-pdb-${var.env}"
-      },
-      {
-        name : "api"
-      }
+    {
+      name : "pre-pdb-${var.env}"
+    },
+    {
+      name : "api"
+    }
     ] : [
-      {
-        name : "api"
-      }
-    ]
+    {
+      name : "api"
+    }
+  ]
 
   pgsql_version         = var.pgsql_version
   backup_retention_days = var.database_backup_retention_days
